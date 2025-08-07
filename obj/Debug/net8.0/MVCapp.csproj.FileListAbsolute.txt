@@ -108,3 +108,4 @@
 /home/blizzy/CSIT/6th Sem/DotNet/MVCapp/obj/Debug/net8.0/ref/MVCapp.dll
 /home/blizzy/CSIT/6th Sem/DotNet/MVCapp/bin/Debug/net8.0/MySqlConnector.dll
 /home/blizzy/CSIT/6th Sem/DotNet/MVCapp/bin/Debug/net8.0/Pomelo.EntityFrameworkCore.MySql.dll
+/home/blizzy/CSIT/6th Sem/DotNet/MVCapp/obj/Debug/net8.0/MVCapp.sourcelink.json

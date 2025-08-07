@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MVCapp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8d8ec0f86ad3ecd01c6132d11b66fbcba0af3883")]
 [assembly: System.Reflection.AssemblyProductAttribute("MVCapp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MVCapp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
